@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "AdminPanel.Data/1.0.0": {
+        "runtime": {
+          "AdminPanel.Data.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AdminPanel.Data/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

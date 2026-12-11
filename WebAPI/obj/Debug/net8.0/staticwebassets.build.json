@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "j6MTkGizKraf9d4NDehc/QZjCkHmIKFb+oe/u94yuvU=",
+  "Source": "AdminPanel.WebAPI",
+  "BasePath": "_content/AdminPanel.WebAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

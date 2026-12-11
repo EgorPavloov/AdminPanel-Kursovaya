@@ -1,0 +1,17 @@
+/Users/egorpavloov/Kursovaya/Services/bin/Debug/net8.0/AdminPanel.Services.deps.json
+/Users/egorpavloov/Kursovaya/Services/bin/Debug/net8.0/AdminPanel.Services.dll
+/Users/egorpavloov/Kursovaya/Services/bin/Debug/net8.0/AdminPanel.Services.pdb
+/Users/egorpavloov/Kursovaya/Services/bin/Debug/net8.0/AdminPanel.Data.dll
+/Users/egorpavloov/Kursovaya/Services/bin/Debug/net8.0/AdminPanel.Repositories.dll
+/Users/egorpavloov/Kursovaya/Services/bin/Debug/net8.0/AdminPanel.Repositories.pdb
+/Users/egorpavloov/Kursovaya/Services/bin/Debug/net8.0/AdminPanel.Data.pdb
+/Users/egorpavloov/Kursovaya/Services/obj/Debug/net8.0/AdminPanel.Services.csproj.AssemblyReference.cache
+/Users/egorpavloov/Kursovaya/Services/obj/Debug/net8.0/AdminPanel.Services.GeneratedMSBuildEditorConfig.editorconfig
+/Users/egorpavloov/Kursovaya/Services/obj/Debug/net8.0/AdminPanel.Services.AssemblyInfoInputs.cache
+/Users/egorpavloov/Kursovaya/Services/obj/Debug/net8.0/AdminPanel.Services.AssemblyInfo.cs
+/Users/egorpavloov/Kursovaya/Services/obj/Debug/net8.0/AdminPanel.Services.csproj.CoreCompileInputs.cache
+/Users/egorpavloov/Kursovaya/Services/obj/Debug/net8.0/AdminPan.87D2297A.Up2Date
+/Users/egorpavloov/Kursovaya/Services/obj/Debug/net8.0/AdminPanel.Services.dll
+/Users/egorpavloov/Kursovaya/Services/obj/Debug/net8.0/refint/AdminPanel.Services.dll
+/Users/egorpavloov/Kursovaya/Services/obj/Debug/net8.0/AdminPanel.Services.pdb
+/Users/egorpavloov/Kursovaya/Services/obj/Debug/net8.0/ref/AdminPanel.Services.dll

@@ -1,0 +1,17 @@
+/Users/egorpavloov/Kursovaya/Repositories/bin/Debug/net8.0/AdminPanel.Repositories.deps.json
+/Users/egorpavloov/Kursovaya/Repositories/bin/Debug/net8.0/AdminPanel.Repositories.runtimeconfig.json
+/Users/egorpavloov/Kursovaya/Repositories/bin/Debug/net8.0/AdminPanel.Repositories.dll
+/Users/egorpavloov/Kursovaya/Repositories/bin/Debug/net8.0/AdminPanel.Repositories.pdb
+/Users/egorpavloov/Kursovaya/Repositories/bin/Debug/net8.0/AdminPanel.Data.dll
+/Users/egorpavloov/Kursovaya/Repositories/bin/Debug/net8.0/AdminPanel.Data.pdb
+/Users/egorpavloov/Kursovaya/Repositories/obj/Debug/net8.0/AdminPanel.Repositories.csproj.AssemblyReference.cache
+/Users/egorpavloov/Kursovaya/Repositories/obj/Debug/net8.0/AdminPanel.Repositories.GeneratedMSBuildEditorConfig.editorconfig
+/Users/egorpavloov/Kursovaya/Repositories/obj/Debug/net8.0/AdminPanel.Repositories.AssemblyInfoInputs.cache
+/Users/egorpavloov/Kursovaya/Repositories/obj/Debug/net8.0/AdminPanel.Repositories.AssemblyInfo.cs
+/Users/egorpavloov/Kursovaya/Repositories/obj/Debug/net8.0/AdminPanel.Repositories.csproj.CoreCompileInputs.cache
+/Users/egorpavloov/Kursovaya/Repositories/obj/Debug/net8.0/AdminPan.55FE4BC5.Up2Date
+/Users/egorpavloov/Kursovaya/Repositories/obj/Debug/net8.0/AdminPanel.Repositories.dll
+/Users/egorpavloov/Kursovaya/Repositories/obj/Debug/net8.0/refint/AdminPanel.Repositories.dll
+/Users/egorpavloov/Kursovaya/Repositories/obj/Debug/net8.0/AdminPanel.Repositories.pdb
+/Users/egorpavloov/Kursovaya/Repositories/obj/Debug/net8.0/AdminPanel.Repositories.genruntimeconfig.cache
+/Users/egorpavloov/Kursovaya/Repositories/obj/Debug/net8.0/ref/AdminPanel.Repositories.dll

@@ -1,0 +1,63 @@
+{
+  "version": 2,
+  "dgSpecHash": "hhIPzB1fSzw=",
+  "success": true,
+  "projectFilePath": "/Users/egorpavloov/Kursovaya/Services/AdminPanel.Services.csproj",
+  "expectedPackageFiles": [
+    "/Users/egorpavloov/.nuget/packages/automapper/13.0.1/automapper.13.0.1.nupkg.sha512",
+    "/Users/egorpavloov/.nuget/packages/microsoft.data.sqlite.core/8.0.34/microsoft.data.sqlite.core.8.0.34.nupkg.sha512",
+    "/Users/egorpavloov/.nuget/packages/microsoft.entityframeworkcore/8.0.34/microsoft.entityframeworkcore.8.0.34.nupkg.sha512",
+    "/Users/egorpavloov/.nuget/packages/microsoft.entityframeworkcore.abstractions/8.0.34/microsoft.entityframeworkcore.abstractions.8.0.34.nupkg.sha512",
+    "/Users/egorpavloov/.nuget/packages/microsoft.entityframeworkcore.analyzers/8.0.34/microsoft.entityframeworkcore.analyzers.8.0.34.nupkg.sha512",
+    "/Users/egorpavloov/.nuget/packages/microsoft.entityframeworkcore.relational/8.0.34/microsoft.entityframeworkcore.relational.8.0.34.nupkg.sha512",
+    "/Users/egorpavloov/.nuget/packages/microsoft.entityframeworkcore.sqlite/8.0.34/microsoft.entityframeworkcore.sqlite.8.0.34.nupkg.sha512",
+    "/Users/egorpavloov/.nuget/packages/microsoft.entityframeworkcore.sqlite.core/8.0.34/microsoft.entityframeworkcore.sqlite.core.8.0.34.nupkg.sha512",
+    "/Users/egorpavloov/.nuget/packages/microsoft.extensions.caching.abstractions/8.0.0/microsoft.extensions.caching.abstractions.8.0.0.nupkg.sha512",
+    "/Users/egorpavloov/.nuget/packages/microsoft.extensions.caching.memory/8.0.1/microsoft.extensions.caching.memory.8.0.1.nupkg.sha512",
+    "/Users/egorpavloov/.nuget/packages/microsoft.extensions.configuration.abstractions/8.0.0/microsoft.extensions.configuration.abstractions.8.0.0.nupkg.sha512",
+    "/Users/egorpavloov/.nuget/packages/microsoft.extensions.dependencyinjection/8.0.1/microsoft.extensions.dependencyinjection.8.0.1.nupkg.sha512",
+    "/Users/egorpavloov/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.2/microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "/Users/egorpavloov/.nuget/packages/microsoft.extensions.dependencymodel/8.0.2/microsoft.extensions.dependencymodel.8.0.2.nupkg.sha512",
+    "/Users/egorpavloov/.nuget/packages/microsoft.extensions.logging/8.0.1/microsoft.extensions.logging.8.0.1.nupkg.sha512",
+    "/Users/egorpavloov/.nuget/packages/microsoft.extensions.logging.abstractions/8.0.2/microsoft.extensions.logging.abstractions.8.0.2.nupkg.sha512",
+    "/Users/egorpavloov/.nuget/packages/microsoft.extensions.options/8.0.2/microsoft.extensions.options.8.0.2.nupkg.sha512",
+    "/Users/egorpavloov/.nuget/packages/microsoft.extensions.primitives/8.0.0/microsoft.extensions.primitives.8.0.0.nupkg.sha512",
+    "/Users/egorpavloov/.nuget/packages/sqlitepclraw.bundle_e_sqlite3/2.1.13/sqlitepclraw.bundle_e_sqlite3.2.1.13.nupkg.sha512",
+    "/Users/egorpavloov/.nuget/packages/sqlitepclraw.core/2.1.13/sqlitepclraw.core.2.1.13.nupkg.sha512",
+    "/Users/egorpavloov/.nuget/packages/sqlitepclraw.lib.e_sqlite3/2.1.13/sqlitepclraw.lib.e_sqlite3.2.1.13.nupkg.sha512",
+    "/Users/egorpavloov/.nuget/packages/sqlitepclraw.provider.e_sqlite3/2.1.13/sqlitepclraw.provider.e_sqlite3.2.1.13.nupkg.sha512",
+    "/Users/egorpavloov/.nuget/packages/system.memory/4.5.3/system.memory.4.5.3.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "У пакета \"AutoMapper\" 13.0.1 есть известная уязвимость https://github.com/advisories/GHSA-6vhm-j9h7-f9gh (уровень серьезности: высокий уровень)",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "У пакета \"AutoMapper\" 13.0.1 есть известная уязвимость https://github.com/advisories/GHSA-gpwp-5797-mjff (уровень серьезности: высокий уровень)",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "У пакета \"AutoMapper\" 13.0.1 есть известная уязвимость https://github.com/advisories/GHSA-rvv3-g6hj-g44x (уровень серьезности: высокий уровень)",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}

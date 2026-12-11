@@ -1,0 +1,11 @@
+/Users/egorpavloov/Kursovaya/Data/bin/Debug/net8.0/AdminPanel.Data.deps.json
+/Users/egorpavloov/Kursovaya/Data/bin/Debug/net8.0/AdminPanel.Data.dll
+/Users/egorpavloov/Kursovaya/Data/bin/Debug/net8.0/AdminPanel.Data.pdb
+/Users/egorpavloov/Kursovaya/Data/obj/Debug/net8.0/AdminPanel.Data.GeneratedMSBuildEditorConfig.editorconfig
+/Users/egorpavloov/Kursovaya/Data/obj/Debug/net8.0/AdminPanel.Data.AssemblyInfoInputs.cache
+/Users/egorpavloov/Kursovaya/Data/obj/Debug/net8.0/AdminPanel.Data.AssemblyInfo.cs
+/Users/egorpavloov/Kursovaya/Data/obj/Debug/net8.0/AdminPanel.Data.csproj.CoreCompileInputs.cache
+/Users/egorpavloov/Kursovaya/Data/obj/Debug/net8.0/AdminPanel.Data.dll
+/Users/egorpavloov/Kursovaya/Data/obj/Debug/net8.0/refint/AdminPanel.Data.dll
+/Users/egorpavloov/Kursovaya/Data/obj/Debug/net8.0/AdminPanel.Data.pdb
+/Users/egorpavloov/Kursovaya/Data/obj/Debug/net8.0/ref/AdminPanel.Data.dll
